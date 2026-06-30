@@ -1,15 +1,3 @@
-# Mini Evaluation Language Model
+# Mini Survey Language Model
 
-This project is a small educational implementation of a character-level language model.
-
-The goal is to understand the core mechanics of language models:
-
-- text data
-- tokenization
-- training examples
-- next-token prediction
-- loss functions
-- model training
-- text generation
-
-The first model will be trained on short evaluation-reporting sentences.
+The mini LLM module is an educational component of the survey-agent project. It trains a small language model on public evaluation and survey-design text to learn the mechanics of language modeling, including tokenization, sequence construction, next-token prediction, training loss, optimization, and text generation. The model is not intended to generate production-quality surveys.
